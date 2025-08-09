@@ -1,0 +1,89 @@
+{
+    "client": "Thunder Client",
+    "collectionName": "Gestor de Tareas - Node.js",
+    "dateExported": "2025-08-07T02:22:59.504Z",
+    "version": "1.1",
+    "folders": [],
+    "requests": [
+        {
+            "_id": "117d6247-fcda-40ab-8c00-1cec4bd42259",
+            "colId": "c5825a24-73d6-44d8-8a8e-1c4b09c44756",
+            "containerId": "",
+            "name": "GET - Obtener todas las tareas",
+            "url": "http://localhost:3000/tareas",
+            "method": "GET",
+            "sortNum": 40000,
+            "created": "2025-08-06T22:30:12.798Z",
+            "modified": "2025-08-06T22:30:25.429Z",
+            "headers": [],
+            "params": [],
+            "tests": []
+        },
+        {
+            "_id": "339a9069-b75e-4209-836b-dc84aee6b2a1",
+            "colId": "c5825a24-73d6-44d8-8a8e-1c4b09c44756",
+            "containerId": "",
+            "name": "POST - Crear tarea",
+            "url": "http://localhost:3000/tareas",
+            "method": "POST",
+            "sortNum": 70000,
+            "created": "2025-08-06T23:54:50.719Z",
+            "modified": "2025-08-06T23:55:24.577Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\r\n  \"titulo\": \"Estudiar 5Node.js\",\r\n  \"descripcion\": \"Terminar trabajo integrador\",\r\n  \"fechaLimite\": \"2025-08-15\",\r\n  \"prioridad\": \"alta\",\r\n  \"etiquetas\": [\"escuela\", \"programación5\"]\r\n}\r\n",
+                "form": []
+            },
+            "tests": []
+        },
+        {
+            "_id": "87d74f0a-2fe8-4750-a775-7cabd0934a9c",
+            "colId": "c5825a24-73d6-44d8-8a8e-1c4b09c44756",
+            "containerId": "",
+            "name": "GET - Obtener tarea por ID",
+            "url": "http://localhost:3000/tareas/6893d2be7fc3b0700f31370e",
+            "method": "GET",
+            "sortNum": 90000,
+            "created": "2025-08-06T23:57:30.746Z",
+            "modified": "2025-08-07T00:18:50.895Z",
+            "headers": [],
+            "params": [],
+            "tests": []
+        },
+        {
+            "_id": "2bc675ee-9338-4d21-8e62-4fc1d22449be",
+            "colId": "c5825a24-73d6-44d8-8a8e-1c4b09c44756",
+            "containerId": "",
+            "name": "PUT - Actualizar tarea",
+            "url": "http://localhost:3000/tareas/6893d2be7fc3b0700f31370e",
+            "method": "PUT",
+            "sortNum": 110000,
+            "created": "2025-08-07T00:01:30.824Z",
+            "modified": "2025-08-07T02:16:27.005Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\r\n  \"fechaLimite\": \"2025-08-11T00:00:00.000Z\"\r\n}\r\n",
+                "form": []
+            },
+            "tests": []
+        },
+        {
+            "_id": "5046170f-a431-4c63-acef-ba12e4a3b5a5",
+            "colId": "c5825a24-73d6-44d8-8a8e-1c4b09c44756",
+            "containerId": "",
+            "name": "DELETE - Eliminar tarea",
+            "url": "http://localhost:3000/tareas/6893eb6c128fb166f5925e64",
+            "method": "DELETE",
+            "sortNum": 130000,
+            "created": "2025-08-07T00:07:08.044Z",
+            "modified": "2025-08-07T00:14:56.798Z",
+            "headers": [],
+            "params": [],
+            "tests": []
+        }
+    ]
+}

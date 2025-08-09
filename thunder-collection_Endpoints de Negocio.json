@@ -1,0 +1,51 @@
+{
+    "client": "Thunder Client",
+    "collectionName": "Endpoints de Negocio",
+    "dateExported": "2025-08-07T02:23:12.479Z",
+    "version": "1.1",
+    "folders": [],
+    "requests": [
+        {
+            "_id": "32b7a9d4-be16-4bdd-990d-f75c9084bffd",
+            "colId": "14bc8e3f-cf1d-4da7-abfe-b33e3ffb9214",
+            "containerId": "",
+            "name": "PUT - Marcar como completada",
+            "url": "http://localhost:3000/tareas/6893d2be7fc3b0700f31370e/completar",
+            "method": "PUT",
+            "sortNum": 20000,
+            "created": "2025-08-07T00:37:05.420Z",
+            "modified": "2025-08-07T00:45:41.693Z",
+            "headers": [],
+            "params": [],
+            "tests": []
+        },
+        {
+            "_id": "3a7809c9-6ee2-4c9d-ad23-1477c964883b",
+            "colId": "14bc8e3f-cf1d-4da7-abfe-b33e3ffb9214",
+            "containerId": "",
+            "name": "GET - Tareas por prioridad",
+            "url": "http://localhost:3000/tareas/prioridad/baja",
+            "method": "GET",
+            "sortNum": 30000,
+            "created": "2025-08-07T00:47:43.623Z",
+            "modified": "2025-08-07T01:31:34.756Z",
+            "headers": [],
+            "params": [],
+            "tests": []
+        },
+        {
+            "_id": "c280a401-19b3-41f2-a5ab-d18720c79142",
+            "colId": "14bc8e3f-cf1d-4da7-abfe-b33e3ffb9214",
+            "containerId": "",
+            "name": "GET - Tareas próximas a vencer (7 días)",
+            "url": "http://localhost:3000/tareas/proximas-vencer/7",
+            "method": "GET",
+            "sortNum": 40000,
+            "created": "2025-08-07T01:49:32.034Z",
+            "modified": "2025-08-07T02:16:55.644Z",
+            "headers": [],
+            "params": [],
+            "tests": []
+        }
+    ]
+}
